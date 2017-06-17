@@ -1,6 +1,8 @@
 # Current status
 ## topics
-At the moment I'm able to run fizzbuzz program. (see. https://github.com/matz/streem/tree/master/examples)
+At the moment I'm able to run fizzbuzz program.
+
+(see. https://github.com/matz/streem/tree/master/examples)
 
 ## supported syntax
 ### Data type

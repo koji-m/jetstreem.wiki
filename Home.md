@@ -23,9 +23,13 @@ At the moment I'm able to run fizzbuzz program.
 * print
 * seq
 * map
+* each
+* tcp_server
 
 ### other syntax
 * define function
 * define namespace
 * if statement
+* emit statement
+
 

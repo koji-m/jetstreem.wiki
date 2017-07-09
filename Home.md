@@ -25,6 +25,7 @@ At the moment I'm able to run fizzbuzz program.
 * map
 * each
 * tcp_server
+* tcp_socket
 
 ### other syntax
 * define function
